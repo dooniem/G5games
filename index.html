@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G5 500 in 1 – spilloversikt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="screen">
+  <div class="screen-inner">
+    <div class="top">
+      <h1 class="logo">500 IN 1</h1>
+      <div class="lang" role="group" aria-label="Språk / Language">
+        <button type="button" data-lang="no" aria-pressed="true">Norsk</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <p class="sub" data-i18n="sub"></p>
+    <label class="search">
+      <span class="cursor" aria-hidden="true">&gt;&gt;</span>
+      <span class="sr" data-i18n="searchLabel"></span>
+      <input id="q" type="search" autocomplete="off" spellcheck="false">
+    </label>
+  </div>
+  <div class="grass" aria-hidden="true"></div>
+</header>
+
+<main>
+  <nav class="genres" id="genres" aria-label="Sjanger"></nav>
+
+  <div class="bar">
+    <div class="toggles">
+      <label><input type="checkbox" id="two"> <span data-i18n="two"></span></label>
+      <label><input type="checkbox" id="nohacks"> <span data-i18n="nohacks"></span></label>
+    </div>
+    <div class="sort">
+      <label for="sort" data-i18n="sortLabel"></label>
+      <select id="sort"></select>
+    </div>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <ul class="grid" id="grid"></ul>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<dialog id="detail">
+  <div class="d-wrap">
+    <button class="close" type="button" id="close" data-i18n-aria="close">✕</button>
+    <div class="d-art" id="d-art"></div>
+    <div class="d-body">
+      <p class="d-num" id="d-num"></p>
+      <h2 id="d-title"></h2>
+      <p class="d-menu" id="d-menu"></p>
+      <p class="d-tags" id="d-tags"></p>
+      <p class="d-desc" id="d-desc"></p>
+    </div>
+  </div>
+</dialog>
+
+<footer>
+  <p data-i18n="foot1"></p>
+  <p data-i18n-html="foot2"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
