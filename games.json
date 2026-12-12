@@ -13,7 +13,11 @@
 "en": "Unknown game with a Japanese name (\"underground expedition\"). No reliable source found.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 2,
@@ -29,7 +33,11 @@
 "en": "Unofficial NES take on Angry Birds by Nice Code: launch the bird at the pigs.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 3,
@@ -45,7 +53,11 @@
 "en": "Classic two-player run-and-gun. Very hard, war theme.",
 "goalNo": "Kom deg gjennom 8 brett med jungel, baser og romvesener og beseir sjefen til slutt. Plukk opp våpen merket med bokstaver: S (spredeskudd) er best. Spillet er vunnet når du har slått det siste romvesenet.",
 "goalEn": "Fight through 8 stages of jungle, bases and aliens and beat the final boss. Grab lettered weapons; S (spread) is best. You win by destroying the final alien.",
-"search": "Contra"
+"search": "Contra",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 4,
@@ -61,7 +73,11 @@
 "en": "Contra sequel with top-down stages. Hard and violent.",
 "goalNo": "Som Contra: 8 brett, noen sett ovenfra. Beseir romvesenet i siste brett for å vinne. S-våpenet gjør alt lettere.",
 "goalEn": "Like Contra: 8 stages, some top-down. Beat the alien in the last stage to win. The S weapon makes everything easier.",
-"search": "Super C"
+"search": "Super C",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 5,
@@ -77,7 +93,11 @@
 "en": "Drive a jeep and rescue POWs from a top-down view. Two players at once.",
 "goalNo": "Kjør jeepen gjennom 6 områder, plukk opp krigsfanger og lever dem til helikopteret. Beseir sjefen i hvert område. Spillet er vunnet etter siste område.",
 "goalEn": "Drive through 6 areas, pick up POWs and deliver them to the helicopter. Beat each area's boss. You win after the last area.",
-"search": "Jackal"
+"search": "Jackal",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 6,
@@ -93,7 +113,11 @@
 "en": "Knife-based action behind enemy lines. Difficult.",
 "goalNo": "Ta deg gjennom 6 fiendebaser med kniv og våpen du finner underveis, og redd fangene. Beseir siste base for å vinne.",
 "goalEn": "Get through 6 enemy bases with your knife and found weapons, rescuing prisoners. Clear the last base to win.",
-"search": "Rush'n Attack"
+"search": "Rush'n Attack",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 7,
@@ -109,7 +133,11 @@
 "en": "Japanese platformer about a three-eyed boy. Colourful but tough.",
 "goalNo": "Spill deg gjennom 5 verdener og beseir sjefen i hver. Bruk mynter du samler til å kjøpe energi og våpen i butikken.",
 "goalEn": "Play through 5 worlds and beat each boss. Spend collected coins on health and weapons in the shop.",
-"search": "Mitsume ga Tooru"
+"search": "Mitsume ga Tooru",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 8,
@@ -125,7 +153,11 @@
 "en": "Snowmen turn enemies into snowballs. Great for two, one screen per level.",
 "goalNo": "Gjør alle fiender på skjermen om til snøballer og dytt dem for å rydde brettet. Hvert tiende brett har en sjef. Kom gjennom alle 50 brettene for å vinne.",
 "goalEn": "Turn every enemy into a snowball and push it to clear the floor. Every tenth floor has a boss. Clear all 50 floors to win.",
-"search": "Snow Bros"
+"search": "Snow Bros",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 9,
@@ -141,7 +173,11 @@
 "en": "Contra spin-off with four selectable soldiers.",
 "goalNo": "Velg mellom fire soldater og bytt underveis. Fullfør 5 oppdrag for å vinne.",
 "goalEn": "Pick from four soldiers and switch on the fly. Complete 5 missions to win.",
-"search": "Contra Force"
+"search": "Contra Force",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 10,
@@ -157,7 +193,11 @@
 "en": "Pirate hack based on Contra Force.",
 "goalNo": "Velg mellom fire soldater og bytt underveis. Fullfør 5 oppdrag for å vinne.",
 "goalEn": "Pick from four soldiers and switch on the fly. Complete 5 missions to win.",
-"search": "Contra Force"
+"search": "Contra Force",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 11,
@@ -173,7 +213,11 @@
 "en": "Unofficial Contra game by Waixing.",
 "goalNo": null,
 "goalEn": null,
-"search": "Super Contra 7"
+"search": "Super Contra 7",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 12,
@@ -189,7 +233,11 @@
 "en": "Hack of Super Contra 7.",
 "goalNo": null,
 "goalEn": null,
-"search": "Super Contra 8"
+"search": "Super Contra 8",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 13,
@@ -205,7 +253,11 @@
 "en": "Side-scrolling shooter with flying soldiers.",
 "goalNo": "Fly gjennom 5 brett og skyt ned fiender. To satellitter rundt deg kan stilles til å skyte i ulike retninger. Beseir siste sjef for å vinne.",
 "goalEn": "Fly through 5 stages shooting enemies. Two satellites around you can be aimed in different directions. Beat the final boss to win.",
-"search": "Final Mission"
+"search": "Final Mission",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 14,
@@ -221,7 +273,11 @@
 "en": "The classic. Run, jump, save the princess. Players take turns.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 15,
@@ -237,7 +293,11 @@
 "en": "One of the best platformers ever, with a world map, suits and secrets.",
 "goalNo": "Reis gjennom 8 verdener på et kart og beseir koopalingene i luftskipene. Redd prinsessen fra Bowser i verden 8. Fløyter gir snarveier.",
 "goalEn": "Travel 8 map worlds and beat the Koopalings on their airships. Rescue the princess from Bowser in World 8. Whistles let you skip ahead.",
-"search": "Super Mario Bros. 3"
+"search": "Super Mario Bros. 3",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 16,
@@ -253,7 +313,11 @@
 "en": "Unofficial Mario hack. Can be unusually hard.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 17,
@@ -269,7 +333,11 @@
 "en": "Unofficial Mario hack.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 18,
@@ -285,7 +353,11 @@
 "en": "Unofficial Mario hack.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 19,
@@ -301,7 +373,11 @@
 "en": "Unofficial Mario hack.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 20,
@@ -317,7 +393,11 @@
 "en": "Unofficial Mario hack.",
 "goalNo": "Løp mot høyre gjennom 8 verdener med 4 brett hver, og beseir Bowser i hver borg. Spillet er vunnet når du redder prinsesse Peach i verden 8-4. Tips: rørene i 1-2 og 4-2 er hemmelige snarveier («warp zones»).",
 "goalEn": "Run right through 8 worlds of 4 levels and beat Bowser in each castle. You win by rescuing Princess Peach in 8-4. Tip: the warp zones in 1-2 and 4-2 are secret shortcuts.",
-"search": "Super Mario Bros."
+"search": "Super Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 21,
@@ -333,7 +413,11 @@
 "en": "Puzzle game: match coloured pills to viruses.",
 "goalNo": "Fjern alle virusene i flasken ved å legge tre eller flere like farger på rad (piller + virus). Hvert nivå har flere virus. Ingen slutt, bare stadig høyere nivå.",
 "goalEn": "Clear every virus by lining up four of the same colour (pills + viruses). Each level has more viruses. No ending, just higher levels.",
-"search": "Dr. Mario"
+"search": "Dr. Mario",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 22,
@@ -349,7 +433,11 @@
 "en": "Unofficial Street Fighter knock-off for NES.",
 "goalNo": "Slå motstanderen i én-mot-én-kamper. Den som tømmer den andres energi først, vinner runden.",
 "goalEn": "Beat opponents one on one. Drain their energy first to win the round.",
-"search": "Street Fighter"
+"search": "Street Fighter",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 23,
@@ -365,7 +453,11 @@
 "en": "Action adventure where the hero kicks through enemies.",
 "goalNo": "Spill gjennom 8 kapitler med spark og trylleformler, og beseir den onde heksen til slutt.",
 "goalEn": "Play through 8 chapters using kicks and magic, and defeat the evil witch at the end.",
-"search": "Kick Master"
+"search": "Kick Master",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 24,
@@ -381,7 +473,11 @@
 "en": "Cute beat 'em up version of Final Fight.",
 "goalNo": "Velg en av tre helter og slåss gjennom 5 områder i byen. Beseir sjefen i siste område for å redde Jessica.",
 "goalEn": "Pick one of three heroes and brawl through 5 city areas. Beat the final boss to rescue Jessica.",
-"search": "Mighty Final Fight"
+"search": "Mighty Final Fight",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 25,
@@ -397,7 +493,11 @@
 "en": "Unofficial Street Fighter knock-off.",
 "goalNo": "Slå motstanderen i én-mot-én-kamper. Den som tømmer den andres energi først, vinner runden.",
 "goalEn": "Beat opponents one on one. Drain their energy first to win the round.",
-"search": "Street Fighter"
+"search": "Street Fighter",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 26,
@@ -413,7 +513,11 @@
 "en": "One-on-one fighting with the Ninja Turtles.",
 "goalNo": "Vinn turneringen ved å slå alle motstanderne én mot én.",
 "goalEn": "Win the tournament by beating every opponent one on one.",
-"search": "Turtles Fighter"
+"search": "Turtles Fighter",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 27,
@@ -429,7 +533,11 @@
 "en": "Colourful tropical platformer. Eat fruit to keep your energy up.",
 "goalNo": "Kom gjennom 8 områder med 4 runder hver. Energien synker hele tiden, så spis frukt for å fylle den opp. Ta egg for å få øks eller skateboard. Redd prinsessen til slutt.",
 "goalEn": "Get through 8 areas of 4 rounds. Your energy drains constantly, so eat fruit to refill it. Break eggs for an axe or skateboard. Rescue the princess at the end.",
-"search": "Adventure Island"
+"search": "Adventure Island",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 28,
@@ -445,7 +553,11 @@
 "en": "Sequel with dinosaurs to ride.",
 "goalNo": "Som forrige, men med 8 øyer på et kart og dinosaurer du kan ri på. Beseir sjefen på hver øy for å vinne.",
 "goalEn": "Like the first, but with 8 islands on a map and rideable dinosaurs. Beat each island's boss to win.",
-"search": "Adventure Island II"
+"search": "Adventure Island II",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 29,
@@ -461,7 +573,11 @@
 "en": "Third island adventure with more dinosaurs.",
 "goalNo": "Samme oppskrift: øyer på kart, dinosaurer og frukt for energi. Beseir romvesenet til slutt for å vinne.",
 "goalEn": "Same recipe: map islands, dinosaurs and fruit for energy. Beat the alien at the end to win.",
-"search": "Adventure Island 3"
+"search": "Adventure Island 3",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 30,
@@ -477,7 +593,11 @@
 "en": "Classic space shooter with power-ups.",
 "goalNo": "Fly gjennom 7 brett. Samle røde kapsler og velg oppgraderinger på linjen nederst (fart, missiler, laser, «option»). Beseir siste sjef, så starter spillet på nytt, vanskeligere.",
 "goalEn": "Fly through 7 stages. Collect red capsules and choose upgrades on the bar (speed, missile, laser, option). Beat the last boss and the game loops, harder.",
-"search": "Gradius"
+"search": "Gradius",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 31,
@@ -493,7 +613,11 @@
 "en": "Gradius relative where two can fly together.",
 "goalNo": "Fly gjennom 6 brett, både fra siden og ovenfra. Samle kapsler for oppgraderinger og beseir monsteret Zelos til slutt.",
 "goalEn": "Fly through 6 stages, side-on and top-down. Collect capsules for upgrades and defeat Zelos at the end.",
-"search": "Life Force"
+"search": "Life Force",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 32,
@@ -509,7 +633,11 @@
 "en": "Ninja Turtles action. Famously difficult.",
 "goalNo": "Styr de fire skilpaddene, bytt mellom dem når én er skadet, og redd April og Splinter fra Shredder gjennom 6 områder.",
 "goalEn": "Control all four turtles, swapping when one is hurt, and rescue April and Splinter from Shredder across 6 areas.",
-"search": "Teenage Mutant Ninja Turtles"
+"search": "Teenage Mutant Ninja Turtles",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 33,
@@ -525,7 +653,11 @@
 "en": "Disney platformer for two players at once. Great for siblings.",
 "goalNo": "Spill som Chip eller Dale, kast kasser på fiender og redd kattungen. Velg rute på kartet og beseir Fat Cat til slutt. To spillere kan kaste hverandre.",
 "goalEn": "Play as Chip or Dale, throw crates at enemies and pick your route on the map. Defeat Fat Cat at the end. Two players can throw each other.",
-"search": "Chip 'n Dale Rescue Rangers"
+"search": "Chip 'n Dale Rescue Rangers",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 34,
@@ -541,7 +673,11 @@
 "en": "The sequel, just as good for two.",
 "goalNo": "Samme spillestil som første spill. Stopp Fat Cat fra å stjele en farao-lampe og beseir ham til slutt.",
 "goalEn": "Same style as the first game. Stop Fat Cat stealing a pharaoh's lamp and defeat him at the end.",
-"search": "Chip 'n Dale Rescue Rangers 2"
+"search": "Chip 'n Dale Rescue Rangers 2",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 35,
@@ -557,7 +693,11 @@
 "en": "Unofficial Chip 'n Dale variant.",
 "goalNo": "Spill som Chip eller Dale, kast kasser på fiender og redd kattungen. Velg rute på kartet og beseir Fat Cat til slutt. To spillere kan kaste hverandre.",
 "goalEn": "Play as Chip or Dale, throw crates at enemies and pick your route on the map. Defeat Fat Cat at the end. Two players can throw each other.",
-"search": "Chip 'n Dale Rescue Rangers"
+"search": "Chip 'n Dale Rescue Rangers",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 36,
@@ -573,7 +713,11 @@
 "en": "Street basketball with the Kunio-kun crew.",
 "goalNo": "Vinn basketkampene i gatene mot andre lag. Det er nesten ingen regler, og du kan slåss om ballen.",
 "goalEn": "Win street basketball matches against other teams. There are almost no rules and you can fight for the ball.",
-"search": "Hot Blood Basketball"
+"search": "Hot Blood Basketball",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": null
 },
 {
 "id": 37,
@@ -589,7 +733,11 @@
 "en": "Japanese River City Ransom: brawling and shopping.",
 "goalNo": "Slåss mot gjenger i byen, tjen penger og kjøp mat og ferdigheter. Beseir sjefene og redd kjæresten til slutt. Menyene er på japansk.",
 "goalEn": "Fight gangs around town, earn money and buy food and skills. Beat the bosses and rescue your girlfriend at the end. Menus are in Japanese.",
-"search": "Hot Blood Story"
+"search": "Hot Blood Story",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": null
 },
 {
 "id": 38,
@@ -605,7 +753,11 @@
 "en": "Japanese Renegade: street brawling.",
 "goalNo": "Slåss gjennom 4 områder mot gjenger og beseir sjefen i hvert område.",
 "goalEn": "Brawl through 4 areas of gangs and beat each area's boss.",
-"search": "Hot Blood High School"
+"search": "Hot Blood High School",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": null
 },
 {
 "id": 39,
@@ -621,7 +773,11 @@
 "en": "Classic street beat 'em up.",
 "goalNo": "Slåss gjennom 4 områder og redd Marian. Du får nye angrep jo mer du slåss.",
 "goalEn": "Fight through 4 areas and rescue Marian. You unlock new moves as you fight.",
-"search": "Double Dragon"
+"search": "Double Dragon",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 40,
@@ -637,7 +793,11 @@
 "en": "The sequel, now for two players.",
 "goalNo": "Slåss gjennom 9 områder sammen med en venn og beseir Shadow Master til slutt.",
 "goalEn": "Brawl through 9 areas with a friend and beat the Shadow Master at the end.",
-"search": "Double Dragon II: The Revenge"
+"search": "Double Dragon II: The Revenge",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 41,
@@ -653,7 +813,11 @@
 "en": "Third Double Dragon.",
 "goalNo": "Reis verden rundt, samle de hellige steinene og beseir dronningen til slutt.",
 "goalEn": "Travel the world collecting the sacred stones and defeat the queen at the end.",
-"search": "Double Dragon III"
+"search": "Double Dragon III",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 42,
@@ -669,7 +833,11 @@
 "en": "Unofficial variant.",
 "goalNo": "Reis verden rundt, samle de hellige steinene og beseir dronningen til slutt.",
 "goalEn": "Travel the world collecting the sacred stones and defeat the queen at the end.",
-"search": "Double Dragon III"
+"search": "Double Dragon III",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 43,
@@ -685,7 +853,11 @@
 "en": "Cute platformer with Buster Bunny.",
 "goalNo": "Spill som Buster Bunny, bytt til venner som kan grave, fly eller svømme, og redd Babs fra Montana Max gjennom 6 verdener.",
 "goalEn": "Play as Buster Bunny, swap to friends who dig, fly or swim, and rescue Babs from Montana Max across 6 worlds.",
-"search": "Tiny Toon Adventures"
+"search": "Tiny Toon Adventures",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 44,
@@ -701,7 +873,11 @@
 "en": "Ninja action. One of the hardest NES games.",
 "goalNo": "Spill som Ryu gjennom 6 akter, med filmscener mellom brettene. Beseir den onde demonen til slutt. Svært vanskelig.",
 "goalEn": "Play as Ryu through 6 acts with cutscenes between levels. Defeat the demon at the end. Very hard.",
-"search": "Ninja Gaiden"
+"search": "Ninja Gaiden",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 45,
@@ -717,7 +893,11 @@
 "en": "Japanese Goonies game: find your friends.",
 "goalNo": "Let gjennom 5 områder etter sju nøkler som åpner fengselsdørene, og redd vennene dine. Finn den siste vennen for å vinne.",
 "goalEn": "Search 5 areas for seven keys that open the cells, and rescue your friends. Find the last friend to win.",
-"search": "The Goonies"
+"search": "The Goonies",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 46,
@@ -733,7 +913,11 @@
 "en": "Tanks defending a base. Great co-op for two.",
 "goalNo": "Forsvar ørnen (basen din) nederst på skjermen og ødelegg alle 20 fiendetanksene på brettet. Hvis ørnen blir truffet, er spillet over. 35 brett, deretter starter det på nytt.",
 "goalEn": "Protect the eagle (your base) at the bottom and destroy all 20 enemy tanks on each stage. If the eagle is hit, it's game over. 35 stages, then it loops.",
-"search": "Battle City"
+"search": "Battle City",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 47,
@@ -749,7 +933,11 @@
 "en": "Expanded pirate Battle City with more levels.",
 "goalNo": "Forsvar ørnen (basen din) nederst på skjermen og ødelegg alle 20 fiendetanksene på brettet. Hvis ørnen blir truffet, er spillet over. 35 brett, deretter starter det på nytt.",
 "goalEn": "Protect the eagle (your base) at the bottom and destroy all 20 enemy tanks on each stage. If the eagle is hit, it's game over. 35 stages, then it loops.",
-"search": "Battle City"
+"search": "Battle City",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 48,
@@ -765,7 +953,11 @@
 "en": "The classic. Rotate and stack the blocks.",
 "goalNo": "Snu og flytt blokkene slik at de fyller hele rader, som da forsvinner. Spillet har ingen slutt: det handler om å få høyest mulig poengsum før blokkene når toppen.",
 "goalEn": "Rotate and move the blocks to fill whole rows, which then vanish. There's no ending: score as high as you can before the stack reaches the top.",
-"search": "Tetris"
+"search": "Tetris",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 49,
@@ -774,14 +966,18 @@
 "title": "Chinese Chess (Xiangqi)",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Kinesisk sjakk mot maskinen.",
 "en": "Chinese chess against the computer.",
 "goalNo": "Sett motstanderens general i sjakk matt, som i vanlig sjakk.",
 "goalEn": "Checkmate the opponent's general, as in regular chess.",
-"search": "Chinese Chess"
+"search": "Chinese Chess",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 50,
@@ -790,14 +986,18 @@
 "title": "Gomoku Narabe",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "Gomoku Narabe Renju (Japan)",
 "no": "Fem på rad mot maskinen.",
 "en": "Five in a row against the computer.",
 "goalNo": "Få fem brikker på rad (vannrett, loddrett eller diagonalt) før maskinen gjør det.",
 "goalEn": "Get five stones in a row (any direction) before the computer does.",
-"search": "Gomoku Narabe"
+"search": "Gomoku Narabe",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 51,
@@ -806,14 +1006,18 @@
 "title": "Mahjong (2P)",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "Mahjong (Japan)",
 "no": "Japansk mahjong.",
 "en": "Japanese mahjong.",
 "goalNo": null,
 "goalEn": null,
-"search": "Mahjong"
+"search": "Mahjong",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": 7
 },
 {
 "id": 52,
@@ -822,14 +1026,18 @@
 "title": "Mahjong (4P)",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "4 Nin Uchi Mahjong (Japan)",
 "no": "Mahjong med fire spillere ved bordet.",
 "en": "Four-player table mahjong.",
 "goalNo": null,
 "goalEn": null,
-"search": "Mahjong"
+"search": "Mahjong",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": 7
 },
 {
 "id": 53,
@@ -845,7 +1053,11 @@
 "en": "Early one-on-one martial arts game.",
 "goalNo": "Slå alle motstanderne én etter én. Hver har sitt eget våpen og triks. Etter den siste begynner runden på nytt.",
 "goalEn": "Defeat each opponent one by one. Each has a weapon or trick of their own. After the last one, the round loops.",
-"search": "Yie Ar Kung-Fu"
+"search": "Yie Ar Kung-Fu",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 54,
@@ -861,7 +1073,11 @@
 "en": "Fight up the floors to rescue your friend.",
 "goalNo": "Slåss deg opp gjennom 5 etasjer i et tempel, beseir sjefen i hver etasje og redd Sylvia på toppen.",
 "goalEn": "Fight up 5 temple floors, beat each floor's boss and rescue Sylvia at the top.",
-"search": "Spartan X"
+"search": "Spartan X",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 55,
@@ -877,7 +1093,11 @@
 "en": "Fly over the ocean shooting down planes.",
 "goalNo": "Fly i 32 brett over Stillehavet og skyt ned fiendefly. Trykk B for en loop som gjør at du unngår skudd.",
 "goalEn": "Fly 32 stages over the Pacific shooting down enemy planes. Press B to loop and dodge bullets.",
-"search": "1942"
+"search": "1942",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 56,
@@ -893,7 +1113,11 @@
 "en": "Space shooter from the Macross anime.",
 "goalNo": null,
 "goalEn": null,
-"search": "Macross"
+"search": "Macross",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 57,
@@ -909,7 +1133,11 @@
 "en": "Circus clown jumping through rings. Short levels and lots of laughs.",
 "goalNo": "Fullfør 5 sirkusnummer: løve gjennom ildringer, line, ball, hest og trapes. Hvert nummer er ett brett med mål på slutten.",
 "goalEn": "Complete 5 circus acts: lion through fire rings, tightrope, ball, horse and trapeze. Each act is a stage with a goal at the end.",
-"search": "Circus Charlie"
+"search": "Circus Charlie",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 58,
@@ -925,7 +1153,11 @@
 "en": "Drop bombs and blast through the maze.",
 "goalNo": "Spreng alle fiendene på brettet og finn den skjulte døren under en av mursteinene. 50 brett. Oppgraderinger gir flere bomber og større eksplosjoner.",
 "goalEn": "Blow up every enemy and find the hidden exit under one of the bricks. 50 stages. Power-ups give more bombs and bigger blasts.",
-"search": "Bomberman"
+"search": "Bomberman",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 59,
@@ -941,7 +1173,11 @@
 "en": "Collect gold and dig holes to trap guards.",
 "goalNo": "Samle alt gullet på brettet. Grav hull i gulvet for å fange vaktene. Når alt gull er tatt, dukker det opp en stige til neste brett. 50 brett.",
 "goalEn": "Collect all the gold. Dig holes to trap guards. When all gold is taken, a ladder appears to the next level. 50 levels.",
-"search": "Lode Runner"
+"search": "Lode Runner",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 60,
@@ -957,7 +1193,11 @@
 "en": "Harder Lode Runner levels.",
 "goalNo": "Samle alt gullet på brettet. Grav hull i gulvet for å fange vaktene. Når alt gull er tatt, dukker det opp en stige til neste brett. 50 brett.",
 "goalEn": "Collect all the gold. Dig holes to trap guards. When all gold is taken, a ladder appears to the next level. 50 levels.",
-"search": "Lode Runner"
+"search": "Lode Runner",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 61,
@@ -973,7 +1213,11 @@
 "en": "Climb an ice mountain with a hammer. Two players at once.",
 "goalNo": "Klatre til toppen av fjellet ved å slå hull i isen over deg. På toppen kan du hoppe opp og gripe fuglen for bonus. 32 fjell.",
 "goalEn": "Climb to the top by breaking the ice above you. At the top, jump to grab the bird for a bonus. 32 mountains.",
-"search": "Ice Climber"
+"search": "Ice Climber",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 62,
@@ -989,7 +1233,11 @@
 "en": "Mario jumps barrels to save the princess.",
 "goalNo": "Hopp over tønner og klatre stiger for å nå prinsessen på toppen. 3 brett (4 i arkadeversjonen) som går i loop, raskere for hver runde.",
 "goalEn": "Jump barrels and climb ladders to reach the princess at the top. 3 stages that loop, faster each round.",
-"search": "Donkey Kong"
+"search": "Donkey Kong",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 63,
@@ -1005,7 +1253,11 @@
 "en": "Little Kong climbs vines to save his dad.",
 "goalNo": "Klatre i lianer og kjettinger for å nå nøkler og frigjøre pappa Donkey Kong fra Mario. 4 brett i loop.",
 "goalEn": "Climb vines and chains to reach keys and free Donkey Kong from Mario. 4 stages that loop.",
-"search": "Donkey Kong Jr."
+"search": "Donkey Kong Jr.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 64,
@@ -1021,7 +1273,11 @@
 "en": "Spray bugs away from Donkey Kong.",
 "goalNo": "Spray insekter bort og skyt Donkey Kong opp til toppen av skjermen for å klare brettet. Ikke la ham komme ned og ikke la biene ta blomstene.",
 "goalEn": "Spray the bugs away and push Donkey Kong to the top to clear the round. Don't let him come down or the bees steal the flowers.",
-"search": "Donkey Kong 3"
+"search": "Donkey Kong 3",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 65,
@@ -1037,7 +1293,11 @@
 "en": "Break bricks with a ball and paddle.",
 "goalNo": "Knus alle klossene på hvert brett med ballen. Fange kapsler for lengre racket, laser og flere baller. 36 brett, deretter sjefen Doh.",
 "goalEn": "Break every brick using the ball. Catch capsules for a longer paddle, lasers and extra balls. 36 rounds, then the boss Doh.",
-"search": "Arkanoid"
+"search": "Arkanoid",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 66,
@@ -1053,7 +1313,11 @@
 "en": "100 m sprint split from a track game. Mash the buttons.",
 "goalNo": "Trykk A og B vekselvis så fort du kan for å løpe raskere enn kvalifiseringstiden.",
 "goalEn": "Alternate A and B as fast as you can to beat the qualifying time.",
-"search": "100m Dash"
+"search": "100m Dash",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 67,
@@ -1062,14 +1326,18 @@
 "title": "10-Yard Fight",
 "genre": "sports",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "10-Yard Fight (USA, Europe)",
 "no": "Amerikansk fotball.",
 "en": "American football.",
 "goalNo": "Spill amerikansk fotball og score flere touchdowns enn motstanderen før tiden går ut.",
 "goalEn": "Play American football and score more touchdowns than the opponent before time runs out.",
-"search": "10-Yard Fight"
+"search": "10-Yard Fight",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 68,
@@ -1085,7 +1353,11 @@
 "en": "Hurdles split from a track game.",
 "goalNo": "Trykk raskt for fart og hopp over hekkene i riktig øyeblikk for å slå kvalifiseringstiden.",
 "goalEn": "Mash for speed and jump the hurdles on time to beat the qualifying time.",
-"search": "110m Hurdles"
+"search": "110m Hurdles",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 69,
@@ -1101,7 +1373,11 @@
 "en": "Nice Code maths game: practise addition.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 70,
@@ -1117,7 +1393,11 @@
 "en": "Small Nice Code minigame (flying).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 71,
@@ -1133,7 +1413,11 @@
 "en": "Nice Code shooter.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 72,
@@ -1149,7 +1433,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 73,
@@ -1165,7 +1453,11 @@
 "en": "Balloon Fight hack.",
 "goalNo": "Sprekk motstandernes ballonger ved å fly over dem, og pass på dine egne. «Balloon Trip» er en egen modus der du unngår lyn så lenge som mulig.",
 "goalEn": "Pop rivals' balloons by flying above them while protecting yours. \"Balloon Trip\" is a separate mode where you dodge sparks as long as you can.",
-"search": "Balloon Fight"
+"search": "Balloon Fight",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 74,
@@ -1181,7 +1473,11 @@
 "en": "Variant of Nice Code's Mad Xmas.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 75,
@@ -1197,7 +1493,11 @@
 "en": "Nice Code minigame (Burrow Explorer variant).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 76,
@@ -1213,7 +1513,11 @@
 "en": "Penguin running across Antarctica jumping holes. Perfect first game.",
 "goalNo": "Nå neste stasjon før tiden går ut: hold pil OPP for fart, hopp over hull og unngå seler. Blinkende flagg gir toppfart. Spillet har ingen slutt, bare vanskeligere runder.",
 "goalEn": "Reach the next station before time runs out: hold UP for speed, jump holes and dodge seals. Flashing flags give top speed. No ending, just harder laps.",
-"search": "Antarctic Adventure"
+"search": "Antarctic Adventure",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 77,
@@ -1229,7 +1533,11 @@
 "en": "Nice Code minigame (fishing variant).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 78,
@@ -1245,7 +1553,11 @@
 "en": "Unknown minigame, not the official Toy Story.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 79,
@@ -1261,7 +1573,11 @@
 "en": "Arabian adventure collecting letters across ships and rooftops.",
 "goalNo": "Samle alle bokstavene som staver EXTRA på hvert brett, og nå prinsessen. Unngå trollene.",
 "goalEn": "Collect the letters spelling EXTRA on each stage and reach the princess. Avoid the genies.",
-"search": "Super Arabian"
+"search": "Super Arabian",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 80,
@@ -1277,7 +1593,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 81,
@@ -1293,7 +1613,11 @@
 "en": "Archery, part of a Nice Code \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 82,
@@ -1309,7 +1633,11 @@
 "en": "Variant of Nice Code's The Farmer.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 83,
@@ -1325,7 +1653,11 @@
 "en": "Nice Code minigame about hoeing.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 84,
@@ -1341,7 +1673,11 @@
 "en": "Nice Code motorbike race.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 85,
@@ -1350,14 +1686,18 @@
 "title": "Baccarat",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Kortspillet baccarat.",
 "en": "The card game baccarat.",
 "goalNo": null,
 "goalEn": null,
-"search": "Baccarat"
+"search": "Baccarat",
+"noGameOver": true,
+"forgiving": true,
+"noText": false,
+"level": 7
 },
 {
 "id": 86,
@@ -1373,7 +1713,11 @@
 "en": "Float with balloons and pop your rivals'. Easy to learn.",
 "goalNo": "Sprekk motstandernes ballonger ved å fly over dem, og pass på dine egne. «Balloon Trip» er en egen modus der du unngår lyn så lenge som mulig.",
 "goalEn": "Pop rivals' balloons by flying above them while protecting yours. \"Balloon Trip\" is a separate mode where you dodge sparks as long as you can.",
-"search": "Balloon Fight"
+"search": "Balloon Fight",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 87,
@@ -1382,14 +1726,18 @@
 "title": "Baseball",
 "genre": "sports",
 "players": 2,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "Baseball (USA, Europe)",
 "no": "Nintendos enkle baseball.",
 "en": "Nintendo's simple baseball.",
 "goalNo": "Spill baseball og ha flere runs enn motstanderlaget etter 9 omganger.",
 "goalEn": "Play baseball and lead after 9 innings.",
-"search": "Baseball"
+"search": "Baseball",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 88,
@@ -1405,7 +1753,11 @@
 "en": "Fire Dragon hack.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 89,
@@ -1421,7 +1773,11 @@
 "en": "Variant of Nice Code's Gate.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 90,
@@ -1437,7 +1793,11 @@
 "en": "Seicross hack: futuristic hoverbike shooting.",
 "goalNo": "Kjør hoverbike, redd de små folkene som står i veien og skyt fiender. Nå slutten før drivstoffet tar slutt.",
 "goalEn": "Ride your hoverbike, rescue the little people and shoot enemies. Reach the end before fuel runs out.",
-"search": "Violent"
+"search": "Violent",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 91,
@@ -1453,7 +1813,11 @@
 "en": "Guide two mirrored penguins through mazes.",
 "goalNo": "Styr to pingviner samtidig. De beveger seg speilvendt. Få dem til å møtes ved hjertet øverst på skjermen.",
 "goalEn": "Steer two penguins at once; they move mirrored. Bring them together at the heart at the top.",
-"search": "Binary Land"
+"search": "Binary Land",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 92,
@@ -1469,7 +1833,11 @@
 "en": "Mother bird feeds her chicks. Cute and calm.",
 "goalNo": "Fly rundt, fang sommerfugler og mat ungene i redet før de sulter. Unngå haukene.",
 "goalEn": "Fly around catching butterflies to feed your chicks before they starve. Avoid the hawks.",
-"search": "Bird Week"
+"search": "Bird Week",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 93,
@@ -1485,7 +1853,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 94,
@@ -1494,14 +1866,18 @@
 "title": "Black White Chess (Reversi)",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Reversi/Othello mot maskinen.",
 "en": "Reversi/Othello against the computer.",
 "goalNo": null,
 "goalEn": null,
-"search": "Black White Chess"
+"search": "Black White Chess",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 95,
@@ -1517,7 +1893,11 @@
 "en": "F1 Race hack.",
 "goalNo": "Kjør så langt som mulig og nå målet før tiden går ut, uten å krasje i andre biler.",
 "goalEn": "Drive as far as you can and reach the finish before time runs out, without crashing.",
-"search": "F1 Race"
+"search": "F1 Race",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 96,
@@ -1533,7 +1913,11 @@
 "en": "Chack'n Pop hack.",
 "goalNo": "Ta igjen alle de stjålne hjertene i labyrinten ved å slippe bomber, og kom deg ut før tiden er ute.",
 "goalEn": "Recover all the stolen hearts in the maze by dropping bombs, then reach the exit before time runs out.",
-"search": "Chack'n Pop"
+"search": "Chack'n Pop",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 97,
@@ -1549,7 +1933,11 @@
 "en": "Nice Code game: drop depth charges on subs.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 98,
@@ -1565,7 +1953,11 @@
 "en": "Minesweeper-like puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": "Bomb Sweeper"
+"search": "Bomb Sweeper",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 99,
@@ -1581,7 +1973,11 @@
 "en": "Mappy hack.",
 "goalNo": "Hent alle de stjålne tingene i huset mens kattene jager deg. Bruk trampolinene og dører for å slå kattene ut.",
 "goalEn": "Recover all the stolen goods while the cats chase you. Use trampolines and doors to knock out the cats.",
-"search": "Mappy"
+"search": "Mappy",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 100,
@@ -1590,14 +1986,18 @@
 "title": "Box World (Boxworld)",
 "genre": "puzzle",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Skyv bokser på plass (Sokoban).",
 "en": "Push boxes into place (Sokoban).",
 "goalNo": null,
 "goalEn": null,
-"search": "Box World"
+"search": "Box World",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 101,
@@ -1613,7 +2013,11 @@
 "en": "Paint every square before enemies catch you (Hwang Shinwei).",
 "goalNo": null,
 "goalEn": null,
-"search": "Brush Roller"
+"search": "Brush Roller",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 102,
@@ -1629,7 +2033,11 @@
 "en": "Nice Code puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 103,
@@ -1645,7 +2053,11 @@
 "en": "Whack-a-mole variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 104,
@@ -1661,7 +2073,11 @@
 "en": "Nice Code insect shooter.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 105,
@@ -1677,7 +2093,11 @@
 "en": "Nice Code puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 106,
@@ -1693,7 +2113,11 @@
 "en": "A chef walks over burgers to build them while sausages chase him.",
 "goalNo": "Gå over burgerdelene for å slippe dem ned på tallerkenene. Brettet er klart når alle burgerne er ferdige. Bruk pepper for å lamme fiendene.",
 "goalEn": "Walk over burger parts to drop them onto the plates. The stage is clear when every burger is built. Use pepper to stun enemies.",
-"search": "BurgerTime"
+"search": "BurgerTime",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 107,
@@ -1709,7 +2133,11 @@
 "en": "Nice Code digging minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 108,
@@ -1725,7 +2153,11 @@
 "en": "Nice Code cannon game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 109,
@@ -1741,7 +2173,11 @@
 "en": "Variant of Nice Code's Mad Xmas.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 110,
@@ -1757,7 +2193,11 @@
 "en": "Cute Taito arcade game with bombs and hearts.",
 "goalNo": "Ta igjen alle de stjålne hjertene i labyrinten ved å slippe bomber, og kom deg ut før tiden er ute.",
 "goalEn": "Recover all the stolen hearts in the maze by dropping bombs, then reach the exit before time runs out.",
-"search": "Chack'n Pop"
+"search": "Chack'n Pop",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 111,
@@ -1773,7 +2213,11 @@
 "en": "Drive a car over highways, painting the road.",
 "goalNo": "Kjør over alle veiene på brettet for å male dem. Hopp over hindre og kast oljekanner på politibiler.",
 "goalEn": "Drive over every road on the stage to paint it. Jump obstacles and throw oil cans at police cars.",
-"search": "City Connection"
+"search": "City Connection",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 112,
@@ -1789,7 +2233,11 @@
 "en": "Unknown, probably a Pac-Land variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 113,
@@ -1805,7 +2253,11 @@
 "en": "Nice Code port of Intellivision's Space Battle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 114,
@@ -1821,7 +2273,11 @@
 "en": "Swim around revealing gold bars. Two players at once.",
 "goalNo": "Svøm rundt i labyrinten og vend stolpene for å avdekke alle gullbarrene. Unngå kråkebollene.",
 "goalEn": "Swim around the maze turning posts to reveal every gold bar. Avoid the sea urchins.",
-"search": "Clu Clu Land"
+"search": "Clu Clu Land",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 115,
@@ -1837,7 +2293,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 116,
@@ -1853,7 +2313,11 @@
 "en": "Raid on Bungeling Bay hack.",
 "goalNo": "Fly helikopteret, bomb alle seks fabrikker og hindre at fienden bygger slagskipet.",
 "goalEn": "Fly the helicopter, bomb all six factories and stop the enemy finishing the battleship.",
-"search": "Raid on Bungeling Bay"
+"search": "Raid on Bungeling Bay",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 117,
@@ -1869,7 +2333,11 @@
 "en": "Super Arabian hack.",
 "goalNo": "Samle alle bokstavene som staver EXTRA på hvert brett, og nå prinsessen. Unngå trollene.",
 "goalEn": "Collect the letters spelling EXTRA on each stage and reach the princess. Avoid the genies.",
-"search": "Super Arabian"
+"search": "Super Arabian",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 118,
@@ -1885,7 +2353,11 @@
 "en": "Ninja-kun hack.",
 "goalNo": "Spill som ninja og bekjemp alle fiendene på hvert brett for å komme videre.",
 "goalEn": "Play as a ninja and defeat every enemy on the stage to advance.",
-"search": "Ninja-kun"
+"search": "Ninja-kun",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 119,
@@ -1901,7 +2373,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 120,
@@ -1917,7 +2393,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 121,
@@ -1933,7 +2413,11 @@
 "en": "Variant of Nice Code's Fly on Cloud.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 122,
@@ -1949,7 +2433,11 @@
 "en": "Variant of Nice Code's Defensive (artillery).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 123,
@@ -1965,7 +2453,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 124,
@@ -1981,7 +2473,11 @@
 "en": "Nice Code crystal puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 125,
@@ -1997,7 +2493,11 @@
 "en": "Nice Code platformer about a bear cub.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 126,
@@ -2013,7 +2513,11 @@
 "en": "Nice Code/Waixing fishing game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 127,
@@ -2029,7 +2533,11 @@
 "en": "Popeye hack.",
 "goalNo": "Fang alle hjertene, notene eller bokstavene som Olive kaster ned før de faller i vannet. Spis spinat for å slå Brutus.",
 "goalEn": "Catch every heart, note or letter Olive throws before it hits the water. Eat spinach to punch Brutus.",
-"search": "Popeye"
+"search": "Popeye",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 128,
@@ -2045,7 +2553,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 129,
@@ -2061,7 +2573,11 @@
 "en": "Nice Code artillery game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 130,
@@ -2077,7 +2593,11 @@
 "en": "Lode Runner hack.",
 "goalNo": "Samle alt gullet på brettet. Grav hull i gulvet for å fange vaktene. Når alt gull er tatt, dukker det opp en stige til neste brett. 50 brett.",
 "goalEn": "Collect all the gold. Dig holes to trap guards. When all gold is taken, a ladder appears to the next level. 50 levels.",
-"search": "Lode Runner"
+"search": "Lode Runner",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 131,
@@ -2093,7 +2613,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 132,
@@ -2109,7 +2633,11 @@
 "en": "Nice Code game: depth-charge submarines.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 133,
@@ -2125,7 +2653,11 @@
 "en": "Nice Code port of Intellivision's Night Stalker.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 134,
@@ -2141,7 +2673,11 @@
 "en": "Variant of Nice Code's Hot Speed.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 135,
@@ -2157,7 +2693,11 @@
 "en": "Pac-Man-like Nintendo game with a little dragon.",
 "goalNo": "Spis alle prikkene i labyrinten som en liten drage mens djevelen flytter brettet. Bruk kors for å puste ild mot fiendene.",
 "goalEn": "Eat all the dots as a little dragon while the devil scrolls the maze. Grab crosses to breathe fire at enemies.",
-"search": "Devil World"
+"search": "Devil World",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 136,
@@ -2173,7 +2713,11 @@
 "en": "Waixing gem puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": "Diamond"
+"search": "Diamond",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 137,
@@ -2189,7 +2733,11 @@
 "en": "Nice Code diamond puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 138,
@@ -2198,14 +2746,18 @@
 "title": "Dice",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Terningspill.",
 "en": "Dice game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Dice"
+"search": "Dice",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 139,
@@ -2221,7 +2773,11 @@
 "en": "Dig tunnels and pump up the monsters.",
 "goalNo": "Grav ganger og bli kvitt alle monstrene: blås dem opp til de sprekker, eller slipp steiner på dem. Brettet er klart når alle monstre er borte.",
 "goalEn": "Dig tunnels and get rid of every monster: pump them up till they pop, or drop rocks on them. The round is clear when they're all gone.",
-"search": "Dig Dug"
+"search": "Dig Dug",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 140,
@@ -2237,7 +2793,11 @@
 "en": "Variant of Nice Code's Mad Xmas.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 141,
@@ -2253,7 +2813,11 @@
 "en": "Discus, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Discus Put"
+"search": "Discus Put",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 142,
@@ -2262,14 +2826,18 @@
 "title": "Dominoes",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Domino.",
 "en": "Dominoes.",
 "goalNo": null,
 "goalEn": null,
-"search": "Dominoes"
+"search": "Dominoes",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 143,
@@ -2285,7 +2853,11 @@
 "en": "Maths game with Donkey Kong Jr.",
 "goalNo": "Løs regnestykker ved å klatre til riktige tall og regnetegn. Velg pluss, minus, gange eller dele.",
 "goalEn": "Solve sums by climbing to the right numbers and signs. Choose addition, subtraction, multiplication or division.",
-"search": "Donkey Kong Jr. Math"
+"search": "Donkey Kong Jr. Math",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 144,
@@ -2301,7 +2873,11 @@
 "en": "Trap monsters behind doors. Japanese Enix classic.",
 "goalNo": "Lur monstrene inn bak dører og lukk dem. Brettet er klart når alle monstre er stengt inne.",
 "goalEn": "Lure monsters behind doors and shut them. The stage is clear when they're all locked in.",
-"search": "Door Door"
+"search": "Door Door",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 145,
@@ -2317,7 +2893,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 146,
@@ -2333,7 +2913,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 147,
@@ -2349,7 +2933,11 @@
 "en": "Nice Code egg minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 148,
@@ -2365,7 +2953,11 @@
 "en": "Billiards.",
 "goalNo": null,
 "goalEn": null,
-"search": "Billiard"
+"search": "Billiard",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 149,
@@ -2381,7 +2973,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 150,
@@ -2397,7 +2993,11 @@
 "en": "Motocross with jumps. Build your own tracks.",
 "goalNo": "Kjør motocross-løp og kom i mål under kvalifiseringstiden. Ikke overopphet motoren. I «Design»-modus kan du bygge egne baner.",
 "goalEn": "Race motocross and finish under the qualifying time. Don't overheat the engine. \"Design\" mode lets you build tracks.",
-"search": "Excitebike"
+"search": "Excitebike",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 151,
@@ -2413,7 +3013,11 @@
 "en": "Space shooter with a drifting ship.",
 "goalNo": "Skyt ned fiendebølger. Den enkle kanonen har uendelig ammo, den doble er begrenset. Spillet har ingen slutt.",
 "goalEn": "Shoot down enemy waves. The single gun is unlimited, the double gun is limited. No ending.",
-"search": "Exerion"
+"search": "Exerion",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 152,
@@ -2422,14 +3026,18 @@
 "title": "F1 Race",
 "genre": "racing",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "F1 Race (Japan)",
 "no": "Formel 1-løp fra Nintendo.",
 "en": "Formula 1 racing from Nintendo.",
 "goalNo": "Kjør så langt som mulig og nå målet før tiden går ut, uten å krasje i andre biler.",
 "goalEn": "Drive as far as you can and reach the finish before time runs out, without crashing.",
-"search": "F1 Race"
+"search": "F1 Race",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 153,
@@ -2445,7 +3053,11 @@
 "en": "Downhill skiing.",
 "goalNo": "Kjør ski gjennom portene ned bakken og nå bunnen under tidsgrensen.",
 "goalEn": "Ski through the gates down the slope and beat the time limit.",
-"search": "Slalom"
+"search": "Slalom",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 154,
@@ -2461,7 +3073,11 @@
 "en": "Top-down war game.",
 "goalNo": "Kjør en kjøretøy-base nordover, fang fiender med strålen og bruk dem i kampen. Ødelegg fiendens base.",
 "goalEn": "Drive your base north, capture enemies with a beam and use them in battle. Destroy the enemy base.",
-"search": "Field Combat"
+"search": "Field Combat",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 155,
@@ -2477,7 +3093,11 @@
 "en": "Xevious hack.",
 "goalNo": "Fly over landskapet, skyt fly i luften og bomb mål på bakken med den andre knappen. Beseir moderskipet Andor Genesis.",
 "goalEn": "Fly over the landscape, shoot air targets and bomb ground targets with the other button. Defeat the mothership Andor Genesis.",
-"search": "Airway"
+"search": "Airway",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 156,
@@ -2493,7 +3113,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 157,
@@ -2509,7 +3133,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 158,
@@ -2525,7 +3153,11 @@
 "en": "Nice Code port of Intellivision's Space Armada.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 159,
@@ -2541,7 +3173,11 @@
 "en": "Wrecking Crew hack: smash walls with a hammer.",
 "goalNo": "Riv alle de grå veggene og stigene på brettet med hammeren, og unngå fiendene. Brettet er klart når alt er revet.",
 "goalEn": "Smash every grey wall and ladder with your hammer while avoiding enemies. The stage is clear when everything is down.",
-"search": "Destroy I"
+"search": "Destroy I",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 160,
@@ -2557,7 +3193,11 @@
 "en": "Nice Code/Waixing game (\"Shark War\").",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 161,
@@ -2573,7 +3213,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 162,
@@ -2589,7 +3233,11 @@
 "en": "A robot that turns into a plane, blast ahead.",
 "goalNo": "Skyt deg fremover som robot på bakken eller fly i lufta. Pass på drivstoffet.",
 "goalEn": "Blast forward as a robot on the ground or a plane in the air. Watch your fuel.",
-"search": "Formation Z"
+"search": "Formation Z",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 163,
@@ -2605,7 +3253,11 @@
 "en": "Nice Code mouse minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 164,
@@ -2614,14 +3266,18 @@
 "title": "Freecell",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Kabalen FreeCell.",
 "en": "FreeCell solitaire.",
 "goalNo": null,
 "goalEn": null,
-"search": "Freecell"
+"search": "Freecell",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 165,
@@ -2637,7 +3293,11 @@
 "en": "Soldier fighting northward, top-down.",
 "goalNo": "Kjemp deg nordover, gjerne med stridsvogn, og kast granat inn i fiendens fort på toppen.",
 "goalEn": "Fight your way north, take a tank if you can, and toss a grenade into the enemy fort at the top.",
-"search": "Front Line"
+"search": "Front Line",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 166,
@@ -2653,7 +3313,11 @@
 "en": "Nice Code fruit game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 167,
@@ -2669,7 +3333,11 @@
 "en": "Nice Code fruit minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 168,
@@ -2685,7 +3353,11 @@
 "en": "Battle City hack.",
 "goalNo": "Forsvar ørnen (basen din) nederst på skjermen og ødelegg alle 20 fiendetanksene på brettet. Hvis ørnen blir truffet, er spillet over. 35 brett, deretter starter det på nytt.",
 "goalEn": "Protect the eagle (your base) at the bottom and destroy all 20 enemy tanks on each stage. If the eagle is hit, it's game over. 35 stages, then it loops.",
-"search": "Battle City"
+"search": "Battle City",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 169,
@@ -2701,7 +3373,11 @@
 "en": "Classic arcade shooter against bug-like aliens.",
 "goalNo": "Skyt ned alle romvesenene i hver bølge. La et romvesen fange skipet ditt, og skyt det så for å få to skip side om side.",
 "goalEn": "Shoot down every alien in each wave. Let an alien capture your ship, then shoot it to get a double ship.",
-"search": "Galaga"
+"search": "Galaga",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 170,
@@ -2717,7 +3393,11 @@
 "en": "Galaga's predecessor.",
 "goalNo": "Skyt ned alle romvesenene i bølgen. De dykker ned mot deg i grupper.",
 "goalEn": "Shoot down every alien in the wave. They dive at you in groups.",
-"search": "Galaxian"
+"search": "Galaxian",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 171,
@@ -2733,7 +3413,11 @@
 "en": "Nice Code shooter.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 172,
@@ -2749,7 +3433,11 @@
 "en": "Variant of Nice Code's Space War.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 173,
@@ -2765,7 +3453,11 @@
 "en": "Nice Code minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 174,
@@ -2781,7 +3473,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 175,
@@ -2797,7 +3493,11 @@
 "en": "Depth Bomb variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 176,
@@ -2813,7 +3513,11 @@
 "en": "Board game (unknown).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 177,
@@ -2829,7 +3533,11 @@
 "en": "Nice Code penalty-kick game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 178,
@@ -2845,7 +3553,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 179,
@@ -2854,14 +3566,18 @@
 "title": "Golf",
 "genre": "sports",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "Golf (USA)",
 "no": "Nintendos golf.",
 "en": "Nintendo golf.",
 "goalNo": "Spill 18 hull golf med færrest mulig slag. Velg kølle, retning og kraft.",
 "goalEn": "Play 18 holes in as few strokes as possible. Pick club, direction and power.",
-"search": "Golf"
+"search": "Golf",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 180,
@@ -2877,7 +3593,11 @@
 "en": "Golf game (unknown version).",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 181,
@@ -2893,7 +3613,11 @@
 "en": "Cub Adventure variant.",
 "goalNo": null,
 "goalEn": null,
-"search": "Grot Kid"
+"search": "Grot Kid",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 182,
@@ -2909,7 +3633,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 183,
@@ -2925,7 +3653,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 184,
@@ -2941,7 +3673,11 @@
 "en": "Galaxian hack.",
 "goalNo": "Skyt ned alle romvesenene i bølgen. De dykker ned mot deg i grupper.",
 "goalEn": "Shoot down every alien in the wave. They dive at you in groups.",
-"search": "Galaxian"
+"search": "Galaxian",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 185,
@@ -2957,7 +3693,11 @@
 "en": "High jump, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "High Jump"
+"search": "High Jump",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 186,
@@ -2973,7 +3713,11 @@
 "en": "Memory game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Memory Test"
+"search": "Memory Test",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 187,
@@ -2989,7 +3733,11 @@
 "en": "Whack-a-mole.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 188,
@@ -3005,7 +3753,11 @@
 "en": "Pinball hack.",
 "goalNo": "Hold ballen i spill med flipperne og få flest mulig poeng. Bonusspill med Mario og prinsessen.",
 "goalEn": "Keep the ball in play with the flippers and score high. Bonus stage with Mario and the princess.",
-"search": "Pinball"
+"search": "Pinball",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 189,
@@ -3021,7 +3773,11 @@
 "en": "Nice Code racing game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 190,
@@ -3037,7 +3793,11 @@
 "en": "Track and field: mash buttons fast.",
 "goalNo": "Gjør alle seks øvelser (100 m, lengde, spyd, hekk, slegge og høyde) og slå kvalifiseringskravet i hver.",
 "goalEn": "Compete in six events and beat the qualifying mark in each.",
-"search": "Hyper Olympic"
+"search": "Hyper Olympic",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 191,
@@ -3046,14 +3806,18 @@
 "title": "Hyper Sports",
 "genre": "sports",
 "players": 2,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": "Hyper Sports (Japan)",
 "no": "Flere sportsøvelser: skyting, stup og mer.",
 "en": "More events: shooting, diving and more.",
 "goalNo": "Fullfør øvelsene (blant annet svømming, skyting, stup og vektløfting) og slå kravene for å gå videre.",
 "goalEn": "Complete the events (swimming, shooting, diving, weightlifting and more) and beat the targets to advance.",
-"search": "Hyper Sports"
+"search": "Hyper Sports",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 192,
@@ -3069,7 +3833,11 @@
 "en": "Japanese peasant-uprising action game.",
 "goalNo": "Samle 8 gullmynter på brettet mens samuraier og ninjaer jakter på deg.",
 "goalEn": "Collect 8 gold coins per stage while samurai and ninjas chase you.",
-"search": "Ikki"
+"search": "Ikki",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 193,
@@ -3085,7 +3853,11 @@
 "en": "Nice Code port of Shark! Shark!: eat smaller fish.",
 "goalNo": "Spis mindre fisker for å vokse, og unngå større fisker og haien.",
 "goalEn": "Eat smaller fish to grow and avoid bigger fish and the shark.",
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 194,
@@ -3101,7 +3873,11 @@
 "en": "Variant of Nice Code's Buzz Bombers port.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 195,
@@ -3117,7 +3893,11 @@
 "en": "Javelin, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Javelin"
+"search": "Javelin",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 196,
@@ -3133,7 +3913,11 @@
 "en": "Jewel puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": "Jewelry"
+"search": "Jewelry",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 197,
@@ -3149,7 +3933,11 @@
 "en": "Knights on ostriches jousting.",
 "goalNo": "Fly på strutsen din og stang ned fiendene ved å treffe dem ovenfra. Samle eggene de etterlater før de klekker.",
 "goalEn": "Fly your ostrich and knock down enemies by hitting them from above. Collect the eggs they leave before they hatch.",
-"search": "Joust"
+"search": "Joust",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 198,
@@ -3165,7 +3953,11 @@
 "en": "Frantic Mouse variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 199,
@@ -3181,7 +3973,11 @@
 "en": "Nice Code minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 200,
@@ -3197,7 +3993,11 @@
 "en": "Japanese karate game.",
 "goalNo": "Slå deg gjennom motstanderne i karatekamper.",
 "goalEn": "Fight your way through opponents in karate bouts.",
-"search": "Karateka"
+"search": "Karateka",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 201,
@@ -3213,7 +4013,11 @@
 "en": "A spy uses elevators to grab documents.",
 "goalNo": "Gå ned gjennom bygningen, hent alle hemmelige dokumenter bak de røde dørene og kom deg til bilen i kjelleren.",
 "goalEn": "Work your way down the building, grab every secret document behind the red doors and escape to the car in the basement.",
-"search": "Elevator Action"
+"search": "Elevator Action",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 202,
@@ -3229,7 +4033,11 @@
 "en": "The original.",
 "goalNo": "Skyt ned alle romvesenene før de når bakken. Gjem deg bak bunkerne.",
 "goalEn": "Shoot every invader before they reach the ground. Hide behind the bunkers.",
-"search": "Space Invaders"
+"search": "Space Invaders",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 203,
@@ -3245,7 +4053,11 @@
 "en": "Stargate hack.",
 "goalNo": null,
 "goalEn": null,
-"search": "Levin Action"
+"search": "Levin Action",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 204,
@@ -3254,14 +4066,18 @@
 "title": "Link (Freecell)",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Kabal-variant.",
 "en": "Solitaire variant.",
 "goalNo": null,
 "goalEn": null,
-"search": "Link"
+"search": "Link",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 205,
@@ -3277,7 +4093,11 @@
 "en": "Long jump, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Jump Long"
+"search": "Jump Long",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 206,
@@ -3293,7 +4113,11 @@
 "en": "Nice Code/Waixing minigame: feed the piggy.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 207,
@@ -3309,7 +4133,11 @@
 "en": "Space billiards. Fun and calm.",
 "goalNo": "Biljard i rommet: senk alle ballene i hullene. Du har bare et visst antall bommerter før spillet er over.",
 "goalEn": "Space billiards: sink all balls in the pockets. Too many misses and it's game over.",
-"search": "Lunar Ball"
+"search": "Lunar Ball",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 208,
@@ -3325,7 +4153,11 @@
 "en": "Defensive variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 209,
@@ -3341,7 +4173,11 @@
 "en": "Hot Speed variant.",
 "goalNo": null,
 "goalEn": null,
-"search": "Lunation"
+"search": "Lunation",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 210,
@@ -3357,7 +4193,11 @@
 "en": "Nice Code Christmas minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 211,
@@ -3373,7 +4213,11 @@
 "en": "Nice Code puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 212,
@@ -3389,7 +4233,11 @@
 "en": "Hallihoo variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 213,
@@ -3405,7 +4253,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 214,
@@ -3421,7 +4273,11 @@
 "en": "Police mouse recovers stolen goods while cats chase him.",
 "goalNo": "Hent alle de stjålne tingene i huset mens kattene jager deg. Bruk trampolinene og dører for å slå kattene ut.",
 "goalEn": "Recover all the stolen goods while the cats chase you. Use trampolines and doors to knock out the cats.",
-"search": "Mappy"
+"search": "Mappy",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 215,
@@ -3437,7 +4293,11 @@
 "en": "Mario and Luigi clear pipes of turtles. Fun for two.",
 "goalNo": "Slå skilpadder og krabber ned ved å stange gulvet under dem, og spark dem av skjermen. Brettet er klart når alle fiendene er borte.",
 "goalEn": "Bump the floor under turtles and crabs to flip them, then kick them away. The phase ends when all enemies are gone.",
-"search": "Mario Bros."
+"search": "Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 216,
@@ -3453,7 +4313,11 @@
 "en": "Star Force hack.",
 "goalNo": "Fly oppover og skyt alt du ser. Bonusmål og hemmeligheter gir ekstra poeng.",
 "goalEn": "Fly upward shooting everything. Bonus targets and secrets give extra points.",
-"search": "Star Force"
+"search": "Star Force",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 217,
@@ -3469,7 +4333,11 @@
 "en": "Binary Land hack.",
 "goalNo": "Styr to pingviner samtidig. De beveger seg speilvendt. Få dem til å møtes ved hjertet øverst på skjermen.",
 "goalEn": "Steer two penguins at once; they move mirrored. Bring them together at the heart at the top.",
-"search": "Binary Land"
+"search": "Binary Land",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 218,
@@ -3485,7 +4353,11 @@
 "en": "Maze game, probably Nice Code/Waixing.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 219,
@@ -3501,7 +4373,11 @@
 "en": "Nice Code maze.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 220,
@@ -3517,7 +4393,11 @@
 "en": "Shoot millipedes and bugs in a garden.",
 "goalNo": "Skyt tusenbeinet og insektene i hagen før de når deg. Spillet har ingen slutt.",
 "goalEn": "Shoot the millipede and bugs before they reach you. No ending.",
-"search": "Millipede"
+"search": "Millipede",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 221,
@@ -3533,7 +4413,11 @@
 "en": "Pathway variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 222,
@@ -3549,7 +4433,11 @@
 "en": "Fly on Cloud variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 223,
@@ -3565,7 +4453,11 @@
 "en": "Nice Code box puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 224,
@@ -3581,7 +4473,11 @@
 "en": "Snake game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Nibbles"
+"search": "Nibbles",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 225,
@@ -3597,7 +4493,11 @@
 "en": "Old Galaxian hack.",
 "goalNo": "Skyt ned alle romvesenene i bølgen. De dykker ned mot deg i grupper.",
 "goalEn": "Shoot down every alien in the wave. They dive at you in groups.",
-"search": "Galaxian"
+"search": "Galaxian",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 226,
@@ -3613,7 +4513,11 @@
 "en": "Japanese ninja platformer.",
 "goalNo": "Spill som ninja og bekjemp alle fiendene på hvert brett for å komme videre.",
 "goalEn": "Play as a ninja and defeat every enemy on the stage to advance.",
-"search": "Ninja-kun"
+"search": "Ninja-kun",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 227,
@@ -3629,7 +4533,11 @@
 "en": "Numbers game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Numbers"
+"search": "Numbers",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 228,
@@ -3645,7 +4553,11 @@
 "en": "Cute Hudson platform puzzle.",
 "goalNo": "Samle all frukten på brettet, og møt Yogurt-jenta for å gå videre. Unngå Nuts.",
 "goalEn": "Collect all the fruit and meet Yogurt to advance. Avoid Nuts.",
-"search": "Nuts & Milk"
+"search": "Nuts & Milk",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 229,
@@ -3654,14 +4566,18 @@
 "title": "Old Maid",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Kortspillet svarteper.",
 "en": "The card game Old Maid.",
 "goalNo": null,
 "goalEn": null,
-"search": "Old Maid"
+"search": "Old Maid",
+"noGameOver": true,
+"forgiving": true,
+"noText": false,
+"level": 7
 },
 {
 "id": 230,
@@ -3677,7 +4593,11 @@
 "en": "Wrestling with cute figures.",
 "goalNo": "Vinn tag-team-wrestlingkamper og bli mester.",
 "goalEn": "Win tag-team wrestling matches to become champion.",
-"search": "M.U.S.C.L.E."
+"search": "M.U.S.C.L.E.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 231,
@@ -3693,7 +4613,11 @@
 "en": "Eat the dots, avoid the ghosts.",
 "goalNo": "Spis alle prikkene i labyrinten og unngå spøkelsene. De store prikkene lar deg spise spøkelsene en kort stund.",
 "goalEn": "Eat every dot and avoid the ghosts. Power pellets let you eat ghosts for a short time.",
-"search": "Pac-Man"
+"search": "Pac-Man",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 5
 },
 {
 "id": 232,
@@ -3702,14 +4626,18 @@
 "title": "Paigow",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Pai gow (kinesisk dominospill).",
 "en": "Pai gow (Chinese dominoes).",
 "goalNo": null,
 "goalEn": null,
-"search": "Paigow"
+"search": "Paigow",
+"noGameOver": true,
+"forgiving": true,
+"noText": false,
+"level": 7
 },
 {
 "id": 233,
@@ -3725,7 +4653,11 @@
 "en": "The Archer variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 234,
@@ -3741,7 +4673,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 235,
@@ -3757,7 +4693,11 @@
 "en": "Fly on Cloud variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 236,
@@ -3773,7 +4713,11 @@
 "en": "Nice Code/Waixing penguin game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 237,
@@ -3789,7 +4733,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 238,
@@ -3805,7 +4753,11 @@
 "en": "Nice Code game (\"build pillars\").",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 239,
@@ -3821,7 +4773,11 @@
 "en": "Nintendo pinball.",
 "goalNo": "Hold ballen i spill med flipperne og få flest mulig poeng. Bonusspill med Mario og prinsessen.",
 "goalEn": "Keep the ball in play with the flippers and score high. Bonus stage with Mario and the princess.",
-"search": "Pinball"
+"search": "Pinball",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 240,
@@ -3837,7 +4793,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 241,
@@ -3853,7 +4813,11 @@
 "en": "Fly on Cloud variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 242,
@@ -3862,14 +4826,18 @@
 "title": "Poker",
 "genre": "board",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Poker.",
 "en": "Poker.",
 "goalNo": null,
 "goalEn": null,
-"search": "Poker"
+"search": "Poker",
+"noGameOver": true,
+"forgiving": true,
+"noText": false,
+"level": 7
 },
 {
 "id": 243,
@@ -3885,7 +4853,11 @@
 "en": "Nice Code minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 244,
@@ -3901,7 +4873,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 245,
@@ -3917,7 +4893,11 @@
 "en": "Popeye collects Olive's hearts.",
 "goalNo": "Fang alle hjertene, notene eller bokstavene som Olive kaster ned før de faller i vannet. Spis spinat for å slå Brutus.",
 "goalEn": "Catch every heart, note or letter Olive throws before it hits the water. Eat spinach to punch Brutus.",
-"search": "Popeye"
+"search": "Popeye",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 246,
@@ -3933,7 +4913,11 @@
 "en": "Word puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": "Word Puzzle"
+"search": "Word Puzzle",
+"noGameOver": false,
+"forgiving": false,
+"noText": false,
+"level": null
 },
 {
 "id": 247,
@@ -3949,7 +4933,11 @@
 "en": "Slide numbers into order.",
 "goalNo": null,
 "goalEn": null,
-"search": "Puzzle"
+"search": "Puzzle",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 248,
@@ -3965,7 +4953,11 @@
 "en": "Pyramid puzzle.",
 "goalNo": null,
 "goalEn": null,
-"search": "Pyramid"
+"search": "Pyramid",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 249,
@@ -3981,7 +4973,11 @@
 "en": "Nice Code/Waixing minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 250,
@@ -3997,7 +4993,11 @@
 "en": "Helicopter bombing factories.",
 "goalNo": "Fly helikopteret, bomb alle seks fabrikker og hindre at fienden bygger slagskipet.",
 "goalEn": "Fly the helicopter, bomb all six factories and stop the enemy finishing the battleship.",
-"search": "Raid on Bungeling Bay"
+"search": "Raid on Bungeling Bay",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 251,
@@ -4013,7 +5013,11 @@
 "en": "Donkey Kong Jr. hack.",
 "goalNo": "Klatre i lianer og kjettinger for å nå nøkler og frigjøre pappa Donkey Kong fra Mario. 4 brett i loop.",
 "goalEn": "Climb vines and chains to reach keys and free Donkey Kong from Mario. 4 stages that loop.",
-"search": "Donkey Kong Jr."
+"search": "Donkey Kong Jr.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 252,
@@ -4029,7 +5033,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 253,
@@ -4045,7 +5053,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 254,
@@ -4061,7 +5073,11 @@
 "en": "Weave through traffic without crashing.",
 "goalNo": "Kjør gjennom 4 baner, unngå andre biler og plukk opp drivstoff. Nå målet før bensinen tar slutt.",
 "goalEn": "Drive 4 courses, dodge cars and pick up fuel. Reach the finish before you run dry.",
-"search": "Road Fighter"
+"search": "Road Fighter",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 255,
@@ -4077,7 +5093,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 256,
@@ -4093,7 +5113,11 @@
 "en": "Mario Bros. hack.",
 "goalNo": "Slå skilpadder og krabber ned ved å stange gulvet under dem, og spark dem av skjermen. Brettet er klart når alle fiendene er borte.",
 "goalEn": "Bump the floor under turtles and crabs to flip them, then kick them away. The phase ends when all enemies are gone.",
-"search": "Mario Bros."
+"search": "Mario Bros.",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 257,
@@ -4109,7 +5133,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 258,
@@ -4125,7 +5153,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 259,
@@ -4141,7 +5173,11 @@
 "en": "Nice Code balancing game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 260,
@@ -4157,7 +5193,11 @@
 "en": "Mad Xmas variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 261,
@@ -4173,7 +5213,11 @@
 "en": "Variant of Nice Code's Buzz Bombers port.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 262,
@@ -4189,7 +5233,11 @@
 "en": "Nice Code garden game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 263,
@@ -4205,7 +5253,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 264,
@@ -4221,7 +5273,11 @@
 "en": "Shooting, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Shoot"
+"search": "Shoot",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 265,
@@ -4237,7 +5293,11 @@
 "en": "Shot put, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Shot Put"
+"search": "Shot Put",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 266,
@@ -4253,7 +5313,11 @@
 "en": "Nice Code port of Intellivision's Snafu (snake game).",
 "goalNo": "Styr slangen og få motstanderen til å kjøre inn i en vegg eller i deg, mens du unngår det samme selv.",
 "goalEn": "Steer your snake and make the opponent crash into a wall or your trail while avoiding the same.",
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 267,
@@ -4269,7 +5333,11 @@
 "en": "WWII plane shooter.",
 "goalNo": "Fly et jagerfly over Stillehavet, skyt fly og senk skip.",
 "goalEn": "Fly a fighter over the Pacific, shoot planes and sink ships.",
-"search": "Sky Destroyer"
+"search": "Sky Destroyer",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 268,
@@ -4285,7 +5353,11 @@
 "en": "Sky Destroyer hack.",
 "goalNo": "Fly et jagerfly over Stillehavet, skyt fly og senk skip.",
 "goalEn": "Fly a fighter over the Pacific, shoot planes and sink ships.",
-"search": "Sky Destroyer"
+"search": "Sky Destroyer",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 269,
@@ -4301,7 +5373,11 @@
 "en": "Unknown Mario minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 270,
@@ -4310,14 +5386,18 @@
 "title": "Snowball (Boxworld)",
 "genre": "puzzle",
 "players": 1,
-"kids": false,
+"kids": true,
 "hack": false,
 "box": null,
 "no": "Variant av Boxworld (Sokoban).",
 "en": "Boxworld (Sokoban) variant.",
 "goalNo": null,
 "goalEn": null,
-"search": "Snowball"
+"search": "Snowball",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 7
 },
 {
 "id": 271,
@@ -4333,7 +5413,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 272,
@@ -4349,7 +5433,11 @@
 "en": "Exerion hack.",
 "goalNo": "Skyt ned fiendebølger. Den enkle kanonen har uendelig ammo, den doble er begrenset. Spillet har ingen slutt.",
 "goalEn": "Shoot down enemy waves. The single gun is unlimited, the double gun is limited. No ending.",
-"search": "Exerion"
+"search": "Exerion",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 273,
@@ -4365,7 +5453,11 @@
 "en": "Urban Champion hack.",
 "goalNo": "Slå motstanderen bakover og ut av skjermen. Pass på politiet og blomsterpottene ovenfra.",
 "goalEn": "Punch the opponent back off the screen. Watch for the police and falling flowerpots.",
-"search": "Urban Champion"
+"search": "Urban Champion",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 274,
@@ -4381,7 +5473,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 275,
@@ -4397,7 +5493,11 @@
 "en": "Variant of Nice Code's Astrosmash port.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 276,
@@ -4413,7 +5513,11 @@
 "en": "Vertical space shooter.",
 "goalNo": "Fly oppover og skyt alt du ser. Bonusmål og hemmeligheter gir ekstra poeng.",
 "goalEn": "Fly upward shooting everything. Bonus targets and secrets give extra points.",
-"search": "Star Force"
+"search": "Star Force",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 277,
@@ -4429,7 +5533,11 @@
 "en": "Probably a Stargate hack.",
 "goalNo": null,
 "goalEn": null,
-"search": "Star Gate"
+"search": "Star Gate",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 278,
@@ -4445,7 +5553,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 279,
@@ -4461,7 +5573,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 280,
@@ -4477,7 +5593,11 @@
 "en": "Millipede hack.",
 "goalNo": "Skyt tusenbeinet og insektene i hagen før de når deg. Spillet har ingen slutt.",
 "goalEn": "Shoot the millipede and bugs before they reach you. No ending.",
-"search": "Millipede"
+"search": "Millipede",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 281,
@@ -4493,7 +5613,11 @@
 "en": "Nice Code minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 282,
@@ -4509,7 +5633,11 @@
 "en": "Tactful variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 283,
@@ -4525,7 +5653,11 @@
 "en": "Nintendo tennis. Two can play doubles.",
 "goalNo": "Vinn tennisskamper mot maskinen eller i double sammen med en venn. Vinn 2 sett for å vinne kampen.",
 "goalEn": "Win tennis matches against the computer or in doubles with a friend. Win 2 sets to take the match.",
-"search": "Tennis"
+"search": "Tennis",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 284,
@@ -4541,7 +5673,11 @@
 "en": "Nice Code/Waixing target game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 285,
@@ -4557,7 +5693,11 @@
 "en": "Nice Code farming game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 286,
@@ -4573,7 +5713,11 @@
 "en": "Unknown minigame.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 287,
@@ -4589,7 +5733,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 288,
@@ -4605,7 +5753,11 @@
 "en": "Triple jump, part of an \"Olympics\" game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Triple Jump"
+"search": "Triple Jump",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 289,
@@ -4621,7 +5773,11 @@
 "en": "Twin Fish variant (match pairs).",
 "goalNo": null,
 "goalEn": null,
-"search": "Twin Boar"
+"search": "Twin Boar",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 290,
@@ -4637,7 +5793,11 @@
 "en": "Nice Code card game: find pairs.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 291,
@@ -4653,7 +5813,11 @@
 "en": "Twin Fish variant.",
 "goalNo": null,
 "goalEn": null,
-"search": "Twin Copters"
+"search": "Twin Copters",
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 292,
@@ -4669,7 +5833,11 @@
 "en": "Nice Code: spot matching fish.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": true,
+"forgiving": true,
+"noText": true,
+"level": 5
 },
 {
 "id": 293,
@@ -4685,7 +5853,11 @@
 "en": "Bug's War variant.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 294,
@@ -4701,7 +5873,11 @@
 "en": "Street fist fight, one on one.",
 "goalNo": "Slå motstanderen bakover og ut av skjermen. Pass på politiet og blomsterpottene ovenfra.",
 "goalEn": "Punch the opponent back off the screen. Watch for the police and falling flowerpots.",
-"search": "Urban Champion"
+"search": "Urban Champion",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 295,
@@ -4717,7 +5893,11 @@
 "en": "Namco maze shooter.",
 "goalNo": "Gå rundt i labyrinten og skyt alle monstrene. Gå inn i warp-feltet for en sidevisning-kamp.",
 "goalEn": "Walk the maze and shoot every monster. Enter warp zones for a side-view battle.",
-"search": "Warpman"
+"search": "Warpman",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 296,
@@ -4733,7 +5913,11 @@
 "en": "Nice Code game.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 297,
@@ -4749,7 +5933,11 @@
 "en": "Nice Code/Waixing maze.",
 "goalNo": null,
 "goalEn": null,
-"search": null
+"search": null,
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": 7
 },
 {
 "id": 298,
@@ -4765,7 +5953,11 @@
 "en": "Waixing boxing game.",
 "goalNo": null,
 "goalEn": null,
-"search": "Wrestle"
+"search": "Wrestle",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 299,
@@ -4781,7 +5973,11 @@
 "en": "Zippy Race hack.",
 "goalNo": "Kjør motorsykkel på tvers av USA fra Los Angeles til New York og nå hver by før drivstoffet tar slutt.",
 "goalEn": "Ride a motorbike across the USA from Los Angeles to New York, reaching each city before your fuel runs out.",
-"search": "Zippy Race"
+"search": "Zippy Race",
+"noGameOver": false,
+"forgiving": false,
+"noText": true,
+"level": null
 },
 {
 "id": 300,
@@ -4797,6 +5993,10 @@
 "en": "Motorbike race across the USA.",
 "goalNo": "Kjør motorsykkel på tvers av USA fra Los Angeles til New York og nå hver by før drivstoffet tar slutt.",
 "goalEn": "Ride a motorbike across the USA from Los Angeles to New York, reaching each city before your fuel runs out.",
-"search": "Zippy Race"
+"search": "Zippy Race",
+"noGameOver": false,
+"forgiving": true,
+"noText": true,
+"level": 5
 }
 ]

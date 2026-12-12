@@ -5,11 +5,11 @@
     no: {
       sub: 'Alle spillene i G5 Game Player 500 in 1, sortert etter sjanger. Søk på navn eller nummer, og trykk på et spill for å se hva det går ut på.',
       searchLabel: 'Søk', searchPh: 'Søk på navn eller nummer',
-      kidsChip: 'Barnevennlig', two: '2 spillere samtidig', nohacks: 'Skjul hacks og varianter',
+      ageLabel: 'Passer for', ageAll: 'Alle', age5: 'Fra 5 år', age7: 'Fra 7 år', nogo: 'Ingen game over', forg: 'Dør sjelden', notext: 'Uten lesing', two: '2 spillere samtidig', nohacks: 'Skjul hacks og varianter',
       sortLabel: 'Sorter', sortNum: 'Nummer', sortName: 'Navn', sortGenre: 'Sjanger',
       all: 'Alle', count: (n) => `${n} spill`, empty: 'Ingen spill passer søket. Prøv et annet navn, eller velg «Alle».',
       nr: 'Nr.', also: 'også', menuName: 'Navn i menyen', players1: '1 spiller', players2: '2 spillere',
-      kidTag: 'Barnevennlig', hackTag: 'Hack / variant',
+      kidTag: 'Barnevennlig', tag5: 'Fra 5 år', tag7: 'Fra 7 år', hackTag: 'Hack / variant',
       about: 'Om spillet', goal: 'Mål og slik vinner du',
       noGoal: 'Vi har ikke funnet noen beskrivelse av målet. Dette er et lite minispill: som regel gjelder det å få flest mulig poeng på ett skjermbilde.',
       guides: 'Gjennomganger', yt: 'Se hele spillet på YouTube', sw: 'Søk på StrategyWiki', gf: 'Søk på GameFAQs',
@@ -20,11 +20,11 @@
     en: {
       sub: 'Every game on the G5 Game Player 500 in 1, sorted by genre. Search by name or number, and tap a game to see what it is about.',
       searchLabel: 'Search', searchPh: 'Search by name or number',
-      kidsChip: 'Kid-friendly', two: '2 players at once', nohacks: 'Hide hacks and variants',
+      ageLabel: 'Suits', ageAll: 'Everyone', age5: 'Age 5+', age7: 'Age 7+', nogo: 'No game over', forg: 'Rarely die', notext: 'No reading', two: '2 players at once', nohacks: 'Hide hacks and variants',
       sortLabel: 'Sort', sortNum: 'Number', sortName: 'Name', sortGenre: 'Genre',
       all: 'All', count: (n) => `${n} games`, empty: 'No games match. Try another name, or choose "All".',
       nr: 'No.', also: 'also', menuName: 'Name in the menu', players1: '1 player', players2: '2 players',
-      kidTag: 'Kid-friendly', hackTag: 'Hack / variant',
+      kidTag: 'Kid-friendly', tag5: 'Age 5+', tag7: 'Age 7+', hackTag: 'Hack / variant',
       about: 'About the game', goal: 'Goal and how to win',
       noGoal: 'We found no description of the goal. This is a small minigame: usually the aim is to score as many points as you can on a single screen.',
       guides: 'Walkthroughs', yt: 'Watch a full playthrough on YouTube', sw: 'Search StrategyWiki', gf: 'Search GameFAQs',
@@ -51,7 +51,7 @@
 
   let lang = 'no';
   try { const s = localStorage.getItem('g5lang'); if (s === 'en' || s === 'no') lang = s; } catch (e) {}
-  const state = { genre: null, kids: false, q: '', sort: 'num' };
+  const state = { genre: null, age: null, q: '', sort: 'num' };
   let games = [];
 
   const $ = (id) => document.getElementById(id);
@@ -90,7 +90,11 @@
 
   function base() {
     return games.filter((g) => {
-      if (state.kids && !g.kids) return false;
+      if (state.age === 5 && g.level !== 5) return false;
+      if (state.age === 7 && !g.level) return false;
+      if ($('nogo').checked && !g.noGameOver) return false;
+      if ($('forg').checked && !g.forgiving) return false;
+      if ($('notext').checked && !g.noText) return false;
       if ($('two').checked && g.players < 2) return false;
       if ($('nohacks').checked && g.hack) return false;
       if (state.q) {
@@ -103,13 +107,18 @@
     });
   }
 
+  function renderAges() {
+    const t = T[lang];
+    const b = (age, label) => `<button type="button" data-age="${age ?? ''}" aria-pressed="${state.age === age}">${esc(label)}</button>`;
+    $('ages').innerHTML = `<span class="lbl">${esc(t.ageLabel)}</span>` + b(null, t.ageAll) + b(5, '★ ' + t.age5) + b(7, '★ ' + t.age7);
+  }
   function renderGenres() {
+    renderAges();
     const list = base();
     const n = (k) => list.filter((g) => g.genre === k).length;
     const btn = (key, label, count, pressed, extra = '') =>
       `<button type="button" data-g="${key}" aria-pressed="${pressed}" ${extra}>${esc(label)} <span class="n">${count}</span></button>`;
     $('genres').innerHTML =
-      `<button type="button" class="kids" id="kidsChip" aria-pressed="${state.kids}">${esc(T[lang].kidsChip)}</button>` +
       btn('', T[lang].all, list.length, state.genre === null) +
       GENRES.map(([k]) => btn(k, gName(k), n(k), state.genre === k)).join('');
   }
@@ -128,7 +137,7 @@
     $('empty').hidden = list.length > 0;
     $('empty').textContent = T[lang].empty;
     $('grid').innerHTML = list.map((g) => {
-      const flags = [g.players > 1 ? T[lang].players2 : null, g.kids ? '★ ' + T[lang].kidTag : null].filter(Boolean).join(' · ');
+      const flags = [g.players > 1 ? T[lang].players2 : null, g.level ? '★ ' + (g.level === 5 ? T[lang].tag5 : T[lang].tag7) : null].filter(Boolean).join(' · ');
       return `<li><button type="button" class="card" data-id="${g.id}">
         <div class="art">${artHtml(g)}</div>
         <div class="meta">
@@ -147,7 +156,7 @@
     $('d-num').innerHTML = numStr(g);
     $('d-title').textContent = g.title;
     $('d-menu').textContent = `${t.menuName}: ${g.menu}`;
-    $('d-tags').textContent = [gName(g.genre), g.players > 1 ? t.players2 : t.players1, g.kids ? t.kidTag : null, g.hack ? t.hackTag : null].filter(Boolean).join(' · ');
+    $('d-tags').textContent = [gName(g.genre), g.players > 1 ? t.players2 : t.players1, g.level === 5 ? t.tag5 : g.level === 7 ? t.tag7 : null, g.noGameOver ? t.nogo : g.forgiving ? t.forg : null, g.hack ? t.hackTag : null].filter(Boolean).join(' · ');
     const goal = lang === 'no' ? g.goalNo : g.goalEn;
     let links = '';
     if (g.search) {
@@ -168,11 +177,15 @@
   $('q').addEventListener('input', (e) => { state.q = e.target.value.trim(); renderGenres(); render(); });
   $('genres').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.id === 'kidsChip') state.kids = !state.kids;
-    else state.genre = b.dataset.g || null;
+    state.genre = b.dataset.g || null;
     renderGenres(); render();
   });
-  ['two', 'nohacks'].forEach((id) => $(id).addEventListener('change', () => { renderGenres(); render(); }));
+  $('ages').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    state.age = b.dataset.age ? Number(b.dataset.age) : null;
+    renderGenres(); render();
+  });
+  ['two', 'nohacks', 'nogo', 'forg', 'notext'].forEach((id) => $(id).addEventListener('change', () => { renderGenres(); render(); }));
   $('sort').addEventListener('change', (e) => { state.sort = e.target.value; render(); });
   $('grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) open(Number(c.dataset.id)); });
   $('close').addEventListener('click', () => $('detail').close());

@@ -162,3 +162,9 @@ footer a { color: var(--screen); }
 .links { margin: .25rem 0 0; padding-left: 1.1rem; }
 .links a { color: var(--screen); }
 dialog { max-height: calc(100vh - 2rem); overflow: auto; }
+
+.ages { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .6rem; }
+.ages .lbl { font-weight: 700; margin-right: .35rem; }
+.ages button { border: 2px solid #2b6e1c; background: #e3f4da; color: #1d4d12; padding: .4rem .8rem; cursor: pointer; font-size: .95rem; }
+.ages button[aria-pressed="true"] { background: #2b6e1c; color: #fff; }
+.toggles.easy { margin-bottom: 1.1rem; }
