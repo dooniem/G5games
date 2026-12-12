@@ -13,7 +13,7 @@
       about: 'Om spillet', goal: 'Mål og slik vinner du',
       noGoal: 'Vi har ikke funnet noen beskrivelse av målet. Dette er et lite minispill: som regel gjelder det å få flest mulig poeng på ett skjermbilde.',
       guides: 'Gjennomganger', yt: 'Se hele spillet på YouTube', sw: 'Søk på StrategyWiki', gf: 'Søk på GameFAQs',
-      close: 'Lukk',
+      close: 'Lukk', prev: 'Forrige spill', next: 'Neste spill', shotTitle: 'Tittelskjerm', shotPlay: 'Fra spillet', noShots: 'Vi har ingen skjermbilder av dette spillet. Coveret er laget av oss.', swipe: 'Sveip for neste spill',
       foot1: 'Nummer 301–500 i menyen er kopier av 101–300. Mange av de 300 er også hacks eller små minispill.',
       foot2: 'Coverbilder lastes fra <a href="https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System">libretro-thumbnails</a>. Opplysninger om hacks og minispill fra <a href="https://bootleggames.fandom.com/wiki/Nice_Code_Software/Index_of_8-bit_games">BootlegGames Wiki</a> og <a href="https://museum.12bit.club/viewer/ods.php?f=Subor_Q6_game_list.ods">12bit Notepad</a>.',
     },
@@ -28,7 +28,7 @@
       about: 'About the game', goal: 'Goal and how to win',
       noGoal: 'We found no description of the goal. This is a small minigame: usually the aim is to score as many points as you can on a single screen.',
       guides: 'Walkthroughs', yt: 'Watch a full playthrough on YouTube', sw: 'Search StrategyWiki', gf: 'Search GameFAQs',
-      close: 'Close',
+      close: 'Close', prev: 'Previous game', next: 'Next game', shotTitle: 'Title screen', shotPlay: 'In game', noShots: 'We have no screenshots of this game. The cover is one we made.', swipe: 'Swipe for the next game',
       foot1: 'Menu numbers 301–500 are copies of 101–300. Many of the 300 are also hacks or small minigames.',
       foot2: 'Box art is loaded from <a href="https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System">libretro-thumbnails</a>. Details on hacks and minigames from <a href="https://bootleggames.fandom.com/wiki/Nice_Code_Software/Index_of_8-bit_games">BootlegGames Wiki</a> and <a href="https://museum.12bit.club/viewer/ods.php?f=Subor_Q6_game_list.ods">12bit Notepad</a>.',
     },
@@ -59,19 +59,20 @@
   const boxUrl = (g) => g.box ? BOX + encodeURIComponent(g.box) + '.png' : null;
   const numStr = (g) => `${T[lang].nr} ${g.id}` + (g.alt ? ` <span class="alt">(${T[lang].also} ${g.alt})</span>` : '');
 
-  function placeholder(g) {
-    return `<div class="ph"><span>${esc(g.menu)}</span><span class="g">${esc(gName(g.genre))}</span></div>`;
-  }
+  const THUMB = 'https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/';
+  const shotUrl = (kind, name) => name ? THUMB + kind + '/' + encodeURIComponent(name) + '.png' : null;
+  const coverSvg = (g) => `<div class="gen">${window.G5Cover.svg(g)}</div>`;
+  // Card art: real box art, else our own generated cover
   function artHtml(g) {
     const u = boxUrl(g);
-    return u ? `<img loading="lazy" alt="" src="${u}" data-fallback="1">` : placeholder(g);
+    return u ? `<img loading="lazy" alt="" src="${u}" data-fallback="1">` : coverSvg(g);
   }
-  // Replace a failed cover image with the screen-blue placeholder
+  // Replace a failed image with the generated cover
   document.addEventListener('error', (e) => {
     const img = e.target;
     if (img.tagName === 'IMG' && img.dataset.fallback) {
       const g = games.find((x) => x.id === Number(img.closest('[data-id]')?.dataset.id));
-      if (g) img.outerHTML = placeholder(g);
+      if (g) img.outerHTML = coverSvg(g); else img.remove();
     }
   }, true);
 
@@ -136,6 +137,7 @@
     $('count').textContent = T[lang].count(list.length);
     $('empty').hidden = list.length > 0;
     $('empty').textContent = T[lang].empty;
+    current = list;
     $('grid').innerHTML = list.map((g) => {
       const flags = [g.players > 1 ? T[lang].players2 : null, g.level ? '★ ' + (g.level === 5 ? T[lang].tag5 : T[lang].tag7) : null].filter(Boolean).join(' · ');
       return `<li><button type="button" class="card" data-id="${g.id}">
@@ -149,10 +151,17 @@
     }).join('');
   }
 
-  function open(id) {
-    const g = games.find((x) => x.id === id); if (!g) return;
+  let current = [];   // the filtered list shown in the grid
+  let pos = -1;       // index in current of the open game
+  let pushed = false; // whether we added a history entry for the open dialog
+
+  function fill(g) {
     const t = T[lang];
-    $('d-art').innerHTML = `<div data-id="${g.id}" style="height:100%">${artHtml(g)}</div>`;
+    const shots = [[artHtml(g), 'cover']];
+    if (g.titleImg) shots.push([`<img loading="lazy" alt="${esc(t.shotTitle)}" src="${shotUrl('Named_Titles', g.titleImg)}" data-fallback="1">`, 'shot']);
+    if (g.snap) shots.push([`<img loading="lazy" alt="${esc(t.shotPlay)}" src="${shotUrl('Named_Snaps', g.snap)}" data-fallback="1">`, 'shot']);
+    $('d-art').innerHTML = shots.map(([h, c]) => `<figure class="${c}" data-id="${g.id}">${h}</figure>`).join('');
+    $('d-art').scrollLeft = 0;
     $('d-num').innerHTML = numStr(g);
     $('d-title').textContent = g.title;
     $('d-menu').textContent = `${t.menuName}: ${g.menu}`;
@@ -166,12 +175,59 @@
         <li><a target="_blank" rel="noopener" href="https://strategywiki.org/w/index.php?search=${q}">${t.sw}</a></li>
         <li><a target="_blank" rel="noopener" href="https://gamefaqs.gamespot.com/search?game=${q}&platform=41">${t.gf}</a></li></ul>`;
     }
+    const noShots = !g.titleImg && !g.snap ? `<p class="note">${esc(t.noShots)}</p>` : '';
     $('d-desc').innerHTML =
       `<h3>${t.about}</h3><p>${esc(lang === 'no' ? g.no : g.en)}</p>` +
-      `<h3>${t.goal}</h3><p>${esc(goal || t.noGoal)}</p>` + links;
-    $('detail').showModal();
-    $('close').focus();
+      `<h3>${t.goal}</h3><p>${esc(goal || t.noGoal)}</p>` + links + noShots;
+    $('d-pos').textContent = `${pos + 1} / ${current.length}`;
+    $('prev').disabled = pos <= 0;
+    $('next').disabled = pos >= current.length - 1;
+    $('d-scroll').scrollTop = 0;
   }
+
+  function open(id) {
+    pos = current.findIndex((x) => x.id === id);
+    if (pos < 0) return;
+    fill(current[pos]);
+    if (!$('detail').open) {
+      $('detail').showModal();
+      try { history.pushState({ g5: 1 }, ''); pushed = true; } catch (e) { pushed = false; }
+    }
+    $('close').focus({ preventScroll: true });
+  }
+  function step(d) {
+    const n = pos + d;
+    if (n < 0 || n >= current.length) return;
+    pos = n;
+    const body = $('d-scroll');
+    body.classList.remove('slide-l', 'slide-r'); void body.offsetWidth;
+    body.classList.add(d > 0 ? 'slide-l' : 'slide-r');
+    fill(current[pos]);
+  }
+  function closeDetail() {
+    if (!$('detail').open) return;
+    if (pushed) { pushed = false; history.back(); } // popstate closes the dialog
+    else $('detail').close();
+  }
+  window.addEventListener('popstate', () => { pushed = false; if ($('detail').open) $('detail').close(); });
+
+  // Swipe: left/right for next/previous, down (from the top) to close
+  (() => {
+    let x0 = 0, y0 = 0, t0 = 0, tracking = false, fromGallery = false;
+    const el = $('detail');
+    el.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1) return;
+      tracking = true; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+      fromGallery = !!e.target.closest('.d-art') && $('d-art').scrollWidth > $('d-art').clientWidth + 4;
+    }, { passive: true });
+    el.addEventListener('touchend', (e) => {
+      if (!tracking) return; tracking = false;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Date.now() - t0 > 700) return;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && !fromGallery) step(dx < 0 ? 1 : -1);
+      else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.5 && $('d-scroll').scrollTop <= 0) closeDetail();
+    }, { passive: true });
+  })();
 
   // Events
   $('q').addEventListener('input', (e) => { state.q = e.target.value.trim(); renderGenres(); render(); });
@@ -188,8 +244,15 @@
   ['two', 'nohacks', 'nogo', 'forg', 'notext'].forEach((id) => $(id).addEventListener('change', () => { renderGenres(); render(); }));
   $('sort').addEventListener('change', (e) => { state.sort = e.target.value; render(); });
   $('grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) open(Number(c.dataset.id)); });
-  $('close').addEventListener('click', () => $('detail').close());
-  $('detail').addEventListener('click', (e) => { if (e.target === $('detail')) $('detail').close(); });
+  $('close').addEventListener('click', closeDetail);
+  $('prev').addEventListener('click', () => step(-1));
+  $('next').addEventListener('click', () => step(1));
+  $('detail').addEventListener('click', (e) => { if (e.target === $('detail')) closeDetail(); });
+  $('detail').addEventListener('cancel', (e) => { e.preventDefault(); closeDetail(); });
+  $('detail').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
+  });
   document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => {
     lang = b.dataset.lang; try { localStorage.setItem('g5lang', lang); } catch (e) {} applyLang();
   }));
